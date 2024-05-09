@@ -13,106 +13,107 @@ Overall, Cloud Functions act as the backbone of the Easy Parking app's backend i
 
 # Database schema
 
-`{`
- `"$schema": "http://json-schema.org/draft-07/schema#",`
- `"type": "object",`
- `"properties": {`
-   `"chapelWayJSON": {`
-     `"type": "string"`
-   `},`
-   `"fineArtsJSON": {`
-     `"type": "string"`
-   `},`
-   `"flaggRdJSON": {`
-     `"type": "string"`
-   `},`
-   `"keaneyJSON": {`
-     `"type": "string"`
-   `},`
-   `"ryanCenterJSON": {`
-     `"type": "string"`
-   `},`
-   `"Metrics": {`
-     `"type": "object",`
-     `"properties": {`
-       `"NPSScore": {`
-         `"type": "number"`
-       `},`
-       `"detractors": {`
-         `"type": "integer"`
-       `},`
-       `"passives": {`
-         `"type": "integer"`
-       `},`
-       `"promoters": {`
-         `"type": "integer"`
-       `},`
-       `"surveyCount": {`
-         `"type": "integer"`
-       `}`
-     `},`
-     `"required": [`
-       `"NPSScore",`
-       `"detractors",`
-       `"passives",`
-       `"promoters",`
-       `"surveyCount"`
-     `]`
-   `},`
-   `"Users": {`
-     `"type": "array",`
-     `"items": {`
-       `"type": "string"`
-     `}`
-   `},`
-   `"capacity": {`
-     `"type": "object",`
-     `"properties": {`
-       `"chapelWayCAP": {`
-         `"type": "integer"`
-       `},`
-       `"fineArtsCAP": {`
-         `"type": "integer"`
-       `},`
-       `"flaggRdCAP": {`
-         `"type": "integer"`
-       `},`
-       `"keaneyCAP": {`
-         `"type": "integer"`
-       `},`
-       `"ryanCenterCAP": {`
-         `"type": "integer"`
-       `}`
-     `},`
-     `"required": [`
-       `"chapelWayCAP",`
-       `"fineArtsCAP",`
-       `"flaggRdCAP",`
-       `"keaneyCAP",`
-       `"ryanCenterCAP"`
-     `]`
-   `},`
-   `"leavingMarkers": {`
-     `"type": "object",`
-     `"properties": {`
-       `"chapelWay": {`
-         `"type": "null"`
-       `}`
-     `},`
-     `"required": [`
-       `"chapelWay"`
-     `]`
-   `}`
- `},`
- `"required": [`
-   `"chapelWayJSON",`
-   `"fineArtsJSON",`
-   `"flaggRdJSON",`
-   `"keaneyJSON",`
-   `"ryanCenterJSON",`
-   `"Metrics",`
-   `"Users",`
-   `"capacity",`
-   `"leavingMarkers"`
- `]`
-`}`
+> `{`
+>  `"$schema": "http://json-schema.org/draft-07/schema#",`
+>  `"type": "object",`
+>  `"properties": {`
+>    `"chapelWayJSON": {`
+>      `"type": "string"`
+>    `},`
+>    `"fineArtsJSON": {`
+>      `"type": "string"`
+>    `},`
+>    `"flaggRdJSON": {`
+>      `"type": "string"`
+>    `},`
+>    `"keaneyJSON": {`
+>      `"type": "string"`
+>    `},`
+>    `"ryanCenterJSON": {`
+>      `"type": "string"`
+>    `},`
+>    `"Metrics": {`
+>      `"type": "object",`
+>      `"properties": {`
+>        `"NPSScore": {`
+>          `"type": "number"`
+>        `},`
+>        `"detractors": {`
+>          `"type": "integer"`
+>        `},`
+>        `"passives": {`
+>          `"type": "integer"`
+>        `},`
+>        `"promoters": {`
+>          `"type": "integer"`
+>        `},`
+>        `"surveyCount": {`
+>          `"type": "integer"`
+>        `}`
+>      `},`
+>      `"required": [`
+>        `"NPSScore",`
+>        `"detractors",`
+>        `"passives",`
+>        `"promoters",`
+>        `"surveyCount"`
+>      `]`
+>    `},`
+>    `"Users": {`
+>      `"type": "array",`
+>      `"items": {`
+>        `"type": "string"`
+>      `}`
+>    `},`
+>    `"capacity": {`
+>      `"type": "object",`
+>      `"properties": {`
+>        `"chapelWayCAP": {`
+>          `"type": "integer"`
+>        `},`
+>        `"fineArtsCAP": {`
+>          `"type": "integer"`
+>        `},`
+>        `"flaggRdCAP": {`
+>          `"type": "integer"`
+>        `},`
+>        `"keaneyCAP": {`
+>          `"type": "integer"`
+>        `},`
+>        `"ryanCenterCAP": {`
+>          `"type": "integer"`
+>        `}`
+>      `},`
+>      `"required": [`
+>        `"chapelWayCAP",`
+>        `"fineArtsCAP",`
+>        `"flaggRdCAP",`
+>        `"keaneyCAP",`
+>        `"ryanCenterCAP"`
+>      `]`
+>    `},`
+>    `"leavingMarkers": {`
+>      `"type": "object",`
+>      `"properties": {`
+>        `"chapelWay": {`
+>          `"type": "null"`
+>        `}`
+>      `},`
+>      `"required": [`
+>        `"chapelWay"`
+>      `]`
+>    `}`
+>  `},`
+>  `"required": [`
+>    `"chapelWayJSON",`
+>    `"fineArtsJSON",`
+>    `"flaggRdJSON",`
+>    `"keaneyJSON",`
+>    `"ryanCenterJSON",`
+>    `"Metrics",`
+>    `"Users",`
+>    `"capacity",`
+>    `"leavingMarkers"`
+>  `]`
+> `}`
+
