@@ -1,3 +1,8 @@
+![image](https://github.com/Obarrie/CSC305Project/assets/98477991/0f396b2d-b343-4dc0-addd-5581dc1703f8)
+![image](https://github.com/Obarrie/CSC305Project/assets/98477991/5b3b9709-a314-4ae2-94ae-59d399051483)
+
+
+
 ![Image 4-23-24 at 12 08 PM](https://github.com/Obarrie/CSC305Project/assets/98501751/3b51be91-dc57-43a5-b6ef-733c29617c4b)
 
 In the front end of our EasyParking app, the orange and purple blocks serve a crucial role in retrieving and managing parking lot data for the map view. The orange blocks, utilizing the "get value from" function, fetch values from the "Parking Lots" data source and store them in the variable "currentMapNum," which represent identifiers or location information for the parking lots. With a "join" component, these blocks are used to combine multiple values from the data source into the "currentMapNum" variable, enhancing its utility. Meanwhile, the purple blocks also access the "Parking Lots" source, specifically targeting rows identified by "Totals" and "Capacity" values, storing the fetched data in the same "currentMapNum" variable. These block codes from Thunkable show an effective mechanism for retrieving and organizing parking lot information, and also facilitate the display of availability, capacity, or other pertinent details on the app's map interface.
